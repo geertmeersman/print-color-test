@@ -1,5 +1,5 @@
-# python:3.13-alpine 3.13.18-alpine3.24
-FROM python:3.13-alpine@sha256:9ef1a599f863231c3d91e941389bfdc4a2d6070557243d54df1a4e57015b960e
+# python:3.13-alpine 3.13.18-alpine3.25
+FROM python:3.13-alpine@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d
 
 ENV TZ=Europe/Brussels
 ENV DEBIAN_FRONTEND=noninteractive
