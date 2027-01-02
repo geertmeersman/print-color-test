@@ -1,6 +1,12 @@
 # python:3.13-alpine 3.13.18-alpine3.25
 FROM python:3.13-alpine@sha256:2dafa4c95926379dcc636436837cce19e084c7c42cf65f141e011529febca06e
 
+ARG VERSION=dev
+LABEL org.opencontainers.image.source="https://github.com/geertmeersman/print-color-test" \
+      org.opencontainers.image.title="print-color-test" \
+      org.opencontainers.image.licenses="MIT" \
+      org.opencontainers.image.version="${VERSION}"
+
 ENV TZ=Europe/Brussels
 ENV DEBIAN_FRONTEND=noninteractive
 
